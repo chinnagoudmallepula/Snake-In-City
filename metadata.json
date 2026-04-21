@@ -1,0 +1,6 @@
+{
+  "name": "Neon Groove & Slither",
+  "description": "A dark neon-themed application combining a retro Snake game with an AI-generated music player experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Inter:wght@400;600;900&display=swap');
+
+@theme {
+  --font-display: "Anton", sans-serif;
+  --font-mono: "Space Mono", monospace;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-neon: #00FF9C;
+  --color-pink: #FF007A;
+}
+
+@layer utilities {
+  .neon-border {
+    border: 1px solid var(--color-neon);
+    box-shadow: 0 0 15px rgba(0, 255, 156, 0.2);
+  }
+  .neon-text {
+    color: var(--color-neon);
+    text-shadow: 0 0 8px rgba(0, 255, 156, 0.5);
+  }
+  .display-font {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+  }
+  .mono-font {
+    font-family: var(--font-mono);
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+body {
+  background-color: #050505;
+  color: #E0E0E0;
+  font-family: var(--font-sans);
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
